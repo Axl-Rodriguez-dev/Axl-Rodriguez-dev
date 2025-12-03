@@ -5,7 +5,7 @@
   
   ### Software Engineer | Full Stack Developer | Tech Enthusiast
   
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/axl-rodriguez-quiceno-dev)
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/axl-rodriguez-quiceno-dev)
   [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Axl-Rodriguez-dev)
   
 </div>
